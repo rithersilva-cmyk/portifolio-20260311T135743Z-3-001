@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #c9c9c9;
+}
+
+/* CENTRALIZAÇÃO */
+.wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD */
+.card {
+  width: 100%;
+  min-height: 100vh;
+  border-radius: 0;
+}
+
+/* HEADER CURVADO */
+.header {
+  height: 150px;
+  background: #7a7a7a;
+
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+/* FOTO PERFIL */
+.perfil {
+  width: 110px;
+  height: 135px;
+  border-radius: 200%;
+  object-fit: cover;
+
+  border: 4px solid #dcdcdc;
+
+  position: center;
+  bottom: 1em;
+}
+
+/* NOME */
+.name-box {
+  margin-top: -15px;
+  display: flex;
+  justify-content: center;
+}
+
+.name-box p {
+  background: #bfbaba;
+  padding: 10px 25px;
+  border-radius: 30px;
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* LOGO */
+.logo-box {
+  width: 170px;
+  height: 120px;
+  background: #ffffff;
+
+  margin: 25px auto;
+
+  border-radius: 70px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-box img {
+  width: 100px;
+  height: auto;
+}
+
+/* MENU */
+.menu {
+  padding: 0 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* BOTÕES */
+.btn {
+  background: oklch(79.299% 0.00562 16.394);
+  padding: 14px 18px;
+  border-radius: 30px;
+
+  font-size: 16px;
+  font-weight: 500px;
+
+  display: flex;
+  align-items: center;
+  width: fit-content;
+}
+
+/* FOOTER */
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+
+  background: #7a7a7a;
+
+  padding: 15px 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* BOTÕES SOCIAIS */
+.social {
+  justify-content: space-between;
+}
+
+.social i {
+  font-size: 18px;
+}
